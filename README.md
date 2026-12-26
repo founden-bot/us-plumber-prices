@@ -1,12 +1,25 @@
 # What plumbers charge per hour in the US: real price lists and bills
 
-82 plumbers' price lists from 31 states, as the companies put them in writing, what 54 drain companies and local offices ask to clear a drain, and 112 bills Roto-Rooter was paid. Every row names the paper it stands in.
+82 plumbers' price lists from 31 states, as the companies put them in writing, what 54 drain companies and local offices ask to clear a drain, 88 bills cities and states paid for burst and leaking pipes and for drying a building, and 112 bills Roto-Rooter was paid. Every row names the paper it stands in.
 
 - For a home: $80 to $400 an hour on a weekday, $150 in the middle (22 plumbers' own price pages)
 - For towns and schools: $75 to $335 an hour, $125 in the middle (60 signed contracts and bids)
 - At night: 1.4 times the weekday price, in the middle of the lists that name one
 
 What one visit would cost, by time and state: [waterdamagerepair.now/plumber-cost](https://waterdamagerepair.now/plumber-cost)
+
+## Real bills for burst and leaking pipes
+
+88 bills from governments' open checkbooks, 2016 to 2026, all for public buildings. Every bill with its record: [waterdamagerepair.now/burst-pipe-bills](https://waterdamagerepair.now/burst-pipe-bills)
+
+| Job | Bills | Amount |
+|---|---:|---|
+| Burst, broken or frozen pipe | 10 | $204 to $1,770, $500 in the middle |
+| Leak in a wall, ceiling or attic | 12 | $222 to $3,038, $571 in the middle |
+| Leak under the floor slab | 3 | $2,457 to $4,981, $4,213 in the middle |
+| Leaking hot water line | 6 | $932 to $4,942, $2,415 in the middle |
+| Another leaking water pipe | 33 | $284 to $7,371, $945 in the middle |
+| Taking the water out and drying | 24 | $255 to $47,444, $3,214 in the middle |
 
 ## Price lists for homes
 
@@ -134,6 +147,7 @@ Roto-Rooter names no price online. These 112 bills stand in open checkbooks, cou
 - `data/us-plumber-hourly-price-lists.csv`: one row per price list, with the hour by day, night, weekend and holiday, the trip fee, the minimum, what is added to parts, and the paper's address.
 - `data/us-drain-cleaning-prices.csv`: one row per drain company or local office, with its price for each job, whether it is a price list (flat, from, range) or an advertised offer (coupon), what the price depends on, and the page's address.
 - `data/roto-rooter-bills.csv`: one row per bill, with what was done, the amount, the date and the public record.
+- `data/burst-and-leaking-pipe-bills.csv`: one row per bill, with what was done, the kind of building, the amount as paid and in today's money, the month and the public record.
 
 Read 2026-12-24. Prices are as printed, without parts. Towns and schools buy many hours and often pay less than a home. The companies have no part in this dataset; Roto-Rooter is a trademark of its owner.
 
